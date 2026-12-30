@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#ffffff">
+<title>PCB CNC Stüdyosu</title>
+<link rel="icon" href="./simge.svg" type="image/svg+xml">
+<link rel="manifest" href="./manifest.webmanifest">
+<link rel="apple-touch-icon" href="./simge-192.png">
+</head>
+<body>
+<header id="ust">
+  <h1><svg viewBox="0 0 36 36" width="36" height="36" aria-hidden="true"><rect width="36" height="36" rx="11" fill="#f7c21b"/><path d="M13.5 6h9v13.5L18 29l-4.5-9.5z" fill="#17191c"/><path d="M7 29h22" stroke="#b4532a" stroke-width="2.6" stroke-linecap="round"/></svg>PCB CNC Stüdyosu</h1>
+  <nav id="ray" aria-label="Adımlar"></nav>
+  <button id="kaydet" type="button">Projeyi kaydet</button>
+  <button id="durdur" type="button" title="Makineyi durdurur (Esc)"><svg viewBox="0 0 12 12" width="12" height="12" aria-hidden="true"><rect width="12" height="12" rx="2" fill="currentColor"/></svg>Durdur <kbd>Esc</kbd></button>
+</header>
+<main id="sahne" aria-label="Makinenin 3B görünümü">
+  <div id="tuval"></div><div id="etiketler"></div>
+  <p id="bildirim" role="status" aria-live="polite" hidden></p>
+  <div id="bakis" role="group" aria-label="Bakış"></div>
+  <div id="zaman"></div>
+</main>
+<aside id="panel" aria-label="Adım ayarları"></aside>
+<script type="module" src="/src/ana.ts"></script>
+</body>
+</html>

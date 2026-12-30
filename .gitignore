@@ -1,0 +1,14 @@
+node_modules/
+dist/
+ekran/*.png
+test-results/
+*-drc.json
+*.kicad_prl
+firmware/cikti/
+
+# Yayına girmeyen kişisel çalışma dosyaları
+/kaynak/
+/step/
+/CLAUDE.md
+/ILK_MESAJ.md
+/.claude/
